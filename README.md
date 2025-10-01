@@ -14,6 +14,6 @@ Generate 5-7-5 syllable haikus using a Markov chain based on a training text.
 
 ## Usage
 ```bash
-python haiku_generator.py
+python markov_haiku.py
 ```
 🔗 Connect with me https://www.linkedin.com/in/chris-gundes
